@@ -1,0 +1,501 @@
+person_id,gender,age,occupation,sleep_duration,sleep_quality,physical_activity_level,stress_level,bmi_category,blood_pressure,heart_rate,daily_steps,sleep_disorder
+1,Male,22,Healthcare Worker,8.6,5.9,40,5,Obese,140/71,56,16513,
+2,Female,37,Manual Labor,5.2,10.0,65,6,Normal,117/90,69,18355,Sleep Apnea
+3,Male,68,Office Worker,6.7,7.1,59,3,Normal,115/76,55,4912,Sleep Apnea
+4,Male,52,Manual Labor,9.1,6.7,16,6,Overweight,128/70,71,3926,Narcolepsy
+5,Female,33,Retired,6.4,9.9,74,7,Overweight,124/74,92,12808,Narcolepsy
+6,Female,64,Office Worker,8.7,6.3,50,2,Underweight,128/81,63,15966,Insomnia
+7,Female,37,Office Worker,8.6,8.3,101,2,Overweight,116/90,66,3386,Narcolepsy
+8,Female,61,Office Worker,7.4,8.2,74,4,Normal,118/79,69,2979,Insomnia
+9,Male,33,Office Worker,8.1,9.4,16,8,Obese,126/84,67,6597,Narcolepsy
+10,Female,59,Healthcare Worker,9.0,7.1,63,7,Overweight,127/78,81,7990,
+11,Male,30,Retired,7.8,8.7,57,10,Normal,117/79,64,14116,
+12,Male,48,Healthcare Worker,4.4,8.2,115,1,Normal,125/89,91,7225,Narcolepsy
+13,Male,49,Engineer,5.9,8.5,65,7,Underweight,122/85,87,12732,Sleep Apnea
+14,Male,45,Retired,5.1,9.2,79,2,Normal,137/85,90,8845,Narcolepsy
+15,Female,69,Healthcare Worker,7.3,5.0,31,5,Normal,124/74,78,18372,Narcolepsy
+16,Male,30,Healthcare Worker,9.1,8.6,72,6,Obese,121/84,82,5165,
+17,Female,62,Retired,4.3,4.3,62,3,Underweight,125/88,98,9505,Narcolepsy
+18,Female,39,Manual Labor,7.8,5.7,35,7,Overweight,111/72,92,8958,Insomnia
+19,Male,66,Retired,6.9,8.8,26,10,Overweight,133/71,65,17169,Sleep Apnea
+20,Male,66,Teacher,9.0,8.1,105,4,Obese,120/80,60,7221,Sleep Apnea
+21,Female,54,Retired,4.0,9.6,35,7,Obese,126/77,58,7926,Sleep Apnea
+22,Male,65,Engineer,9.0,8.8,15,9,Overweight,124/76,93,7645,Narcolepsy
+23,Male,67,Retired,7.7,9.6,106,9,Overweight,125/88,83,17869,Sleep Apnea
+24,Female,65,Office Worker,8.2,7.4,39,3,Obese,128/81,72,9271,Insomnia
+25,Female,22,Retired,7.2,8.3,70,4,Obese,133/71,66,9540,Insomnia
+26,Female,36,Teacher,9.2,9.3,116,3,Underweight,130/81,95,16480,Narcolepsy
+27,Female,49,Manual Labor,9.3,6.3,32,2,Underweight,125/78,84,6528,
+28,Female,69,Healthcare Worker,4.6,5.0,84,1,Overweight,129/78,83,6454,
+29,Male,34,Manual Labor,4.3,5.8,28,5,Obese,121/75,92,13685,
+30,Male,37,Healthcare Worker,4.9,4.1,34,5,Obese,125/73,71,12438,
+31,Female,49,Teacher,7.2,9.9,59,6,Normal,124/78,92,3535,Narcolepsy
+32,Female,53,Manual Labor,8.0,5.9,21,10,Obese,116/75,94,6063,
+33,Male,23,Retired,9.0,7.2,27,7,Overweight,138/80,83,13426,Sleep Apnea
+34,Female,23,Healthcare Worker,8.1,4.8,24,5,Normal,124/73,93,13795,
+35,Male,42,Engineer,8.1,7.9,100,1,Obese,132/90,72,2956,
+36,Female,36,Manual Labor,5.3,8.6,84,10,Obese,138/80,85,12804,Insomnia
+37,Male,30,Engineer,5.8,7.7,36,2,Overweight,110/73,76,16551,Insomnia
+38,Female,47,Healthcare Worker,7.3,5.8,53,5,Underweight,117/87,98,15158,Sleep Apnea
+39,Female,69,Manual Labor,6.9,4.7,103,10,Overweight,136/84,62,14449,Sleep Apnea
+40,Female,53,Office Worker,6.1,5.1,118,3,Underweight,140/70,96,8220,
+41,Male,40,Office Worker,6.4,6.3,62,1,Obese,125/75,99,6041,Sleep Apnea
+42,Female,52,Teacher,7.7,9.2,53,5,Normal,132/71,84,15894,
+43,Male,23,Engineer,5.3,9.2,69,5,Obese,114/73,57,2815,Sleep Apnea
+44,Female,50,Healthcare Worker,4.7,8.3,68,7,Overweight,110/70,89,6109,
+45,Male,34,Retired,4.2,9.5,46,6,Normal,135/75,76,2516,Narcolepsy
+46,Male,68,Teacher,5.9,6.6,41,3,Underweight,130/81,80,6228,Narcolepsy
+47,Male,37,Retired,8.5,9.2,79,3,Obese,139/89,61,2719,Narcolepsy
+48,Male,65,Manual Labor,6.3,8.3,69,4,Overweight,126/73,92,7135,
+49,Male,57,Teacher,6.8,6.7,115,5,Underweight,119/78,68,9136,
+50,Male,45,Teacher,8.7,6.0,70,8,Overweight,131/76,68,7921,Narcolepsy
+51,Female,49,Manual Labor,6.6,5.8,21,1,Overweight,116/89,92,6892,Sleep Apnea
+52,Female,55,Retired,7.5,4.7,94,6,Overweight,125/83,93,11353,Insomnia
+53,Female,49,Engineer,6.0,5.5,15,5,Obese,121/71,82,3178,
+54,Female,42,Retired,4.4,8.0,65,4,Obese,137/90,77,13940,Sleep Apnea
+55,Male,47,Healthcare Worker,8.7,7.9,36,6,Overweight,112/84,86,11335,Insomnia
+56,Male,54,Retired,6.7,4.1,69,6,Overweight,126/71,55,15825,Narcolepsy
+57,Female,44,Manual Labor,8.1,9.1,114,4,Underweight,125/81,83,7367,Narcolepsy
+58,Male,40,Manual Labor,4.5,6.5,67,7,Normal,117/77,67,10774,Insomnia
+59,Female,43,Manual Labor,8.9,7.4,100,4,Underweight,138/89,70,13048,Narcolepsy
+60,Female,61,Manual Labor,6.4,8.8,26,3,Obese,113/86,85,2542,
+61,Female,39,Office Worker,6.0,4.7,49,1,Overweight,110/73,79,10727,
+62,Female,41,Retired,7.4,9.9,84,5,Overweight,138/70,91,4281,Sleep Apnea
+63,Male,24,Engineer,7.9,5.4,48,10,Normal,113/75,78,14770,Insomnia
+64,Male,30,Manual Labor,4.6,6.7,26,10,Obese,114/85,85,16153,Sleep Apnea
+65,Female,68,Healthcare Worker,6.1,8.0,64,1,Underweight,139/80,77,14343,
+66,Female,33,Engineer,8.2,9.9,36,2,Underweight,135/76,70,9226,Narcolepsy
+67,Female,47,Manual Labor,9.0,4.8,41,6,Obese,131/78,67,17025,Sleep Apnea
+68,Female,56,Office Worker,4.7,9.6,120,3,Normal,115/82,95,12565,
+69,Male,33,Teacher,6.2,8.1,22,9,Overweight,113/75,67,5691,Narcolepsy
+70,Female,59,Manual Labor,7.8,6.1,104,10,Overweight,116/70,77,14865,Sleep Apnea
+71,Female,49,Engineer,5.6,4.5,58,2,Overweight,134/89,96,6604,Sleep Apnea
+72,Male,65,Healthcare Worker,4.4,8.3,71,4,Obese,122/84,55,12248,Insomnia
+73,Male,40,Engineer,6.2,7.6,103,4,Normal,137/84,75,3831,Sleep Apnea
+74,Female,28,Retired,6.8,6.4,35,4,Obese,139/89,96,12330,
+75,Female,37,Engineer,6.6,9.7,24,9,Overweight,135/90,76,14013,
+76,Male,45,Office Worker,7.0,6.4,71,2,Underweight,119/85,79,14623,Narcolepsy
+77,Male,42,Manual Labor,5.4,9.3,97,9,Underweight,122/74,92,12581,Sleep Apnea
+78,Male,57,Healthcare Worker,6.5,8.3,29,4,Overweight,135/88,74,10012,
+79,Female,48,Manual Labor,5.0,6.3,87,1,Normal,114/88,73,18741,Narcolepsy
+80,Male,28,Manual Labor,8.7,6.8,61,1,Normal,120/73,98,8067,Insomnia
+81,Male,41,Retired,7.3,8.6,118,6,Overweight,127/90,75,3111,Sleep Apnea
+82,Female,30,Office Worker,8.7,5.1,68,2,Normal,122/75,99,7212,
+83,Male,52,Office Worker,8.2,9.3,39,5,Obese,136/74,60,2739,Sleep Apnea
+84,Male,24,Engineer,6.0,5.1,84,10,Normal,116/77,93,9942,Sleep Apnea
+85,Male,67,Office Worker,7.1,8.3,111,10,Underweight,137/83,67,9007,Narcolepsy
+86,Female,66,Engineer,8.7,4.8,107,2,Underweight,122/76,69,19256,Insomnia
+87,Male,69,Teacher,5.2,8.8,60,6,Underweight,112/80,64,2976,Sleep Apnea
+88,Female,32,Healthcare Worker,8.4,9.0,112,2,Overweight,136/85,62,10884,Sleep Apnea
+89,Female,41,Retired,7.7,5.2,70,2,Obese,111/70,66,8988,Sleep Apnea
+90,Male,62,Teacher,9.2,7.1,65,2,Obese,140/80,78,19489,Narcolepsy
+91,Male,51,Retired,7.9,4.5,81,3,Overweight,112/81,57,17171,Narcolepsy
+92,Male,63,Retired,6.1,8.4,118,2,Underweight,128/81,77,13537,Insomnia
+93,Female,42,Manual Labor,8.0,7.9,34,9,Obese,116/73,67,17656,Sleep Apnea
+94,Male,31,Retired,4.9,7.4,88,10,Normal,135/70,81,11046,Insomnia
+95,Male,43,Engineer,8.6,5.7,18,3,Obese,129/87,62,13446,
+96,Female,55,Retired,8.4,5.6,64,3,Overweight,115/83,100,9968,Narcolepsy
+97,Female,62,Teacher,8.0,7.7,32,7,Obese,133/89,69,17305,Insomnia
+98,Female,36,Healthcare Worker,6.1,8.6,53,2,Normal,134/87,64,17301,Sleep Apnea
+99,Female,60,Healthcare Worker,8.6,4.2,24,3,Overweight,120/82,90,9463,Insomnia
+100,Male,70,Teacher,7.6,6.9,60,5,Obese,132/71,63,5317,Narcolepsy
+101,Female,29,Engineer,6.0,4.2,82,6,Underweight,110/80,67,3136,Sleep Apnea
+102,Female,33,Manual Labor,4.9,9.2,55,7,Overweight,128/89,98,10856,Sleep Apnea
+103,Female,66,Teacher,5.7,6.3,48,7,Normal,140/70,85,4543,Insomnia
+104,Male,24,Healthcare Worker,8.1,5.8,85,4,Obese,137/78,80,15368,
+105,Female,25,Office Worker,6.1,8.8,98,9,Underweight,135/90,88,19348,Insomnia
+106,Female,66,Manual Labor,4.4,5.1,84,1,Obese,118/89,58,18839,Sleep Apnea
+107,Female,26,Retired,8.1,9.1,19,8,Underweight,125/81,72,4347,Sleep Apnea
+108,Male,55,Engineer,6.9,9.1,31,8,Underweight,113/72,88,15527,
+109,Female,41,Teacher,4.8,8.7,19,5,Underweight,118/79,56,17098,Sleep Apnea
+110,Male,64,Engineer,7.0,5.9,73,10,Normal,126/88,60,5449,Insomnia
+111,Female,40,Retired,4.3,5.7,51,1,Underweight,125/89,63,17095,Sleep Apnea
+112,Male,32,Teacher,7.5,8.7,73,3,Overweight,111/78,56,19558,
+113,Male,53,Teacher,6.5,8.8,92,1,Obese,117/73,81,6131,Narcolepsy
+114,Female,34,Retired,4.1,9.5,97,10,Normal,129/84,93,6511,Sleep Apnea
+115,Male,41,Engineer,7.8,6.3,77,7,Obese,113/77,91,15980,
+116,Female,63,Teacher,7.7,4.4,58,6,Normal,120/73,94,11269,Sleep Apnea
+117,Male,58,Office Worker,5.0,4.4,43,6,Overweight,118/81,75,4625,
+118,Male,51,Retired,7.4,9.6,48,10,Obese,111/72,67,15598,
+119,Male,36,Teacher,4.7,5.3,114,7,Normal,129/84,65,4390,Sleep Apnea
+120,Male,51,Healthcare Worker,8.2,7.5,95,3,Underweight,118/82,70,15061,Insomnia
+121,Male,38,Office Worker,9.4,4.8,110,2,Underweight,110/87,55,9073,Narcolepsy
+122,Female,26,Manual Labor,7.3,4.8,41,6,Normal,114/89,72,17928,Insomnia
+123,Female,58,Office Worker,8.3,6.5,88,9,Obese,131/78,97,6771,
+124,Male,52,Manual Labor,9.0,5.4,84,6,Normal,124/72,91,13642,Insomnia
+125,Male,38,Manual Labor,7.7,4.8,99,5,Overweight,137/79,65,6893,Sleep Apnea
+126,Male,36,Office Worker,5.3,6.8,32,9,Overweight,122/77,60,16250,Sleep Apnea
+127,Male,54,Office Worker,4.9,7.5,114,2,Overweight,110/79,86,8846,Sleep Apnea
+128,Female,66,Engineer,4.9,6.1,97,9,Obese,112/81,97,14817,
+129,Male,42,Office Worker,5.6,7.2,81,3,Obese,125/78,93,12818,Narcolepsy
+130,Male,59,Retired,8.8,9.3,22,3,Overweight,116/72,66,16233,Narcolepsy
+131,Male,23,Retired,7.8,4.2,34,5,Underweight,134/78,65,19850,Narcolepsy
+132,Female,47,Office Worker,6.5,5.5,65,10,Overweight,114/84,60,3922,Narcolepsy
+133,Female,61,Office Worker,4.2,7.1,112,4,Normal,135/86,78,11336,
+134,Female,39,Teacher,8.4,8.1,88,9,Obese,110/74,84,3144,
+135,Female,53,Retired,5.3,5.9,103,4,Obese,120/81,95,2709,
+136,Male,69,Teacher,8.1,7.4,49,4,Obese,127/76,78,6535,Narcolepsy
+137,Male,50,Healthcare Worker,4.5,5.3,76,8,Obese,137/73,87,3571,Narcolepsy
+138,Female,35,Office Worker,5.5,5.7,57,3,Normal,129/88,60,11849,Narcolepsy
+139,Male,50,Healthcare Worker,5.1,5.1,36,6,Obese,134/84,69,11187,
+140,Male,40,Manual Labor,6.9,7.7,119,6,Normal,131/88,56,8442,Insomnia
+141,Female,25,Office Worker,7.6,4.5,20,1,Normal,126/73,87,19264,Insomnia
+142,Male,48,Teacher,6.4,5.0,70,6,Underweight,118/72,78,7119,Narcolepsy
+143,Female,30,Retired,7.0,7.5,28,5,Overweight,136/77,82,6220,Sleep Apnea
+144,Male,46,Engineer,8.1,8.6,44,8,Overweight,124/75,81,11346,Insomnia
+145,Female,27,Retired,6.1,8.1,104,3,Obese,135/84,62,9600,Narcolepsy
+146,Female,25,Retired,8.9,5.7,53,1,Normal,125/77,97,18615,Sleep Apnea
+147,Female,37,Office Worker,4.5,5.9,91,6,Obese,140/78,60,3891,Insomnia
+148,Male,40,Healthcare Worker,5.5,9.9,55,2,Normal,134/88,63,19262,
+149,Female,39,Teacher,4.0,6.8,21,2,Overweight,127/87,58,14087,Narcolepsy
+150,Female,29,Retired,7.8,7.9,74,10,Overweight,118/72,56,6421,Insomnia
+151,Male,58,Manual Labor,6.0,9.7,18,8,Obese,135/79,91,3775,Insomnia
+152,Female,57,Engineer,7.9,8.8,28,10,Normal,111/79,66,12657,
+153,Male,23,Engineer,4.1,9.5,56,3,Normal,126/76,99,10942,Narcolepsy
+154,Female,54,Teacher,7.1,6.0,79,10,Obese,132/75,71,3779,Narcolepsy
+155,Female,54,Manual Labor,4.4,6.4,51,7,Overweight,130/71,73,3009,Insomnia
+156,Female,42,Retired,9.4,9.3,109,5,Overweight,120/89,99,6112,
+157,Male,40,Teacher,6.4,9.2,90,3,Overweight,130/87,89,18060,
+158,Male,47,Manual Labor,6.9,7.3,52,10,Overweight,124/88,95,18851,Sleep Apnea
+159,Female,55,Engineer,5.4,9.9,91,3,Obese,123/86,87,5813,Narcolepsy
+160,Female,68,Teacher,8.6,7.6,108,7,Underweight,110/89,87,15608,Insomnia
+161,Female,53,Office Worker,8.7,8.7,95,8,Obese,116/75,57,13191,Insomnia
+162,Female,70,Teacher,6.8,5.7,77,10,Underweight,118/83,86,4474,Sleep Apnea
+163,Female,48,Retired,4.9,4.1,15,3,Overweight,112/86,84,5527,
+164,Male,69,Teacher,6.0,8.5,78,4,Overweight,130/89,62,14625,Insomnia
+165,Female,51,Healthcare Worker,5.2,4.2,69,10,Overweight,140/89,65,5094,Narcolepsy
+166,Male,60,Teacher,7.2,9.9,115,3,Overweight,138/85,73,8419,Insomnia
+167,Female,23,Retired,5.0,4.0,91,9,Normal,124/80,67,19558,Insomnia
+168,Female,64,Engineer,7.5,7.7,110,10,Normal,133/88,61,10964,Insomnia
+169,Female,48,Engineer,7.6,4.9,81,4,Overweight,121/79,99,8159,
+170,Female,28,Office Worker,4.2,8.5,16,7,Obese,127/90,91,14486,Insomnia
+171,Male,45,Office Worker,5.6,5.0,100,7,Normal,134/78,77,15340,Narcolepsy
+172,Female,24,Retired,6.7,6.6,48,8,Obese,140/79,93,5283,Narcolepsy
+173,Female,63,Manual Labor,8.1,8.2,31,6,Underweight,125/75,68,14889,
+174,Female,36,Engineer,8.3,6.8,112,10,Underweight,136/78,97,16322,Insomnia
+175,Female,59,Engineer,7.0,8.2,92,7,Overweight,133/77,72,17738,
+176,Female,70,Office Worker,9.3,9.4,59,8,Normal,118/83,56,18334,Insomnia
+177,Female,49,Engineer,8.3,5.1,59,4,Normal,136/82,90,15249,Sleep Apnea
+178,Female,32,Engineer,4.0,5.2,96,2,Obese,116/76,100,11083,Insomnia
+179,Female,46,Teacher,5.6,6.3,92,10,Normal,120/78,78,10914,Insomnia
+180,Female,69,Manual Labor,7.9,7.3,45,4,Underweight,130/90,74,15017,Narcolepsy
+181,Female,66,Teacher,5.0,7.8,107,2,Overweight,137/72,91,7025,Narcolepsy
+182,Female,47,Engineer,5.8,5.2,65,8,Obese,121/74,83,8112,Sleep Apnea
+183,Male,64,Retired,8.2,4.6,100,9,Normal,118/88,62,18672,Narcolepsy
+184,Male,46,Office Worker,7.8,7.3,118,3,Normal,119/79,74,14506,Narcolepsy
+185,Male,37,Healthcare Worker,8.5,5.7,50,1,Overweight,121/76,84,11003,Sleep Apnea
+186,Male,22,Teacher,4.4,7.4,42,4,Overweight,123/83,97,7854,Sleep Apnea
+187,Female,37,Engineer,4.7,10.0,46,1,Obese,114/86,84,12812,Insomnia
+188,Male,30,Retired,5.1,8.0,84,6,Overweight,127/74,79,9754,
+189,Female,64,Teacher,8.4,9.0,61,2,Normal,129/76,76,15697,
+190,Female,43,Engineer,6.2,8.2,45,8,Underweight,115/76,73,4539,
+191,Male,24,Healthcare Worker,5.2,9.6,118,8,Overweight,129/70,90,7250,
+192,Female,50,Teacher,7.1,4.9,41,6,Obese,126/79,89,7857,Narcolepsy
+193,Female,49,Retired,8.4,5.1,104,8,Normal,111/74,91,17183,Sleep Apnea
+194,Female,59,Teacher,7.8,8.3,36,4,Normal,116/78,86,19410,
+195,Female,26,Retired,4.3,4.6,71,3,Normal,119/86,57,11110,Insomnia
+196,Male,52,Healthcare Worker,8.6,4.1,73,5,Normal,140/86,84,2850,Insomnia
+197,Male,46,Healthcare Worker,6.4,5.9,20,3,Normal,114/76,62,3032,
+198,Female,39,Teacher,4.1,5.1,70,3,Underweight,113/90,55,18589,Narcolepsy
+199,Male,50,Engineer,6.6,9.3,17,2,Underweight,126/83,69,18769,Insomnia
+200,Male,38,Healthcare Worker,7.8,9.4,96,5,Obese,129/86,72,7093,Sleep Apnea
+201,Female,43,Manual Labor,4.2,9.5,49,4,Normal,116/87,87,10961,Sleep Apnea
+202,Female,29,Engineer,8.3,9.2,49,1,Underweight,137/74,81,14093,Insomnia
+203,Male,41,Manual Labor,6.8,9.2,61,5,Normal,130/75,59,14954,Sleep Apnea
+204,Male,34,Engineer,5.3,6.8,104,5,Underweight,110/90,80,2889,Sleep Apnea
+205,Female,22,Teacher,5.9,7.2,18,10,Obese,131/90,88,6915,
+206,Male,30,Office Worker,8.0,4.5,80,2,Obese,134/81,57,14276,
+207,Male,50,Healthcare Worker,9.1,5.9,58,2,Overweight,132/90,65,13264,Narcolepsy
+208,Male,24,Teacher,4.7,6.8,53,9,Normal,133/73,91,12094,Insomnia
+209,Male,70,Manual Labor,4.8,6.0,47,3,Overweight,113/89,70,7769,Insomnia
+210,Male,46,Engineer,8.1,8.0,61,2,Obese,113/73,68,10443,Sleep Apnea
+211,Female,45,Engineer,5.0,5.1,15,7,Overweight,125/84,84,13392,Sleep Apnea
+212,Male,54,Retired,7.5,7.6,49,7,Obese,133/77,58,8479,Narcolepsy
+213,Female,50,Retired,8.0,9.7,108,7,Obese,135/75,75,15620,Insomnia
+214,Male,64,Engineer,9.3,5.7,48,10,Overweight,135/73,95,13751,
+215,Male,44,Engineer,8.0,9.4,91,5,Normal,111/76,95,15878,Sleep Apnea
+216,Male,63,Teacher,4.8,4.9,17,1,Overweight,117/73,64,10058,Insomnia
+217,Male,29,Retired,8.4,4.3,25,5,Underweight,116/78,100,2565,Narcolepsy
+218,Male,64,Manual Labor,7.7,5.8,23,7,Normal,111/80,81,11588,Sleep Apnea
+219,Male,63,Office Worker,9.0,4.4,105,2,Normal,122/86,91,8414,Sleep Apnea
+220,Male,67,Engineer,4.3,4.7,94,5,Normal,122/77,94,17164,Insomnia
+221,Male,62,Teacher,4.1,4.3,115,3,Obese,135/87,84,15754,Insomnia
+222,Female,26,Office Worker,8.6,7.3,56,5,Normal,140/79,85,6308,
+223,Female,69,Teacher,5.6,7.5,80,10,Underweight,134/85,57,18488,Sleep Apnea
+224,Male,46,Manual Labor,4.5,7.8,27,1,Obese,138/88,80,8200,Sleep Apnea
+225,Male,64,Manual Labor,5.1,8.0,116,5,Obese,111/89,76,11487,Narcolepsy
+226,Female,68,Office Worker,5.0,9.7,118,6,Obese,129/86,83,14885,Narcolepsy
+227,Male,36,Retired,9.0,5.1,26,6,Overweight,138/88,63,19020,Insomnia
+228,Male,38,Office Worker,8.5,4.4,72,6,Normal,128/83,60,9374,Sleep Apnea
+229,Male,52,Teacher,9.1,7.4,94,7,Overweight,110/76,88,14877,
+230,Female,37,Retired,5.7,4.7,27,2,Obese,120/85,80,2716,Insomnia
+231,Female,39,Healthcare Worker,6.5,6.2,102,9,Overweight,130/72,92,10164,Insomnia
+232,Male,42,Healthcare Worker,6.6,5.0,78,4,Overweight,114/87,99,3622,
+233,Male,64,Office Worker,6.4,4.7,53,2,Underweight,131/75,68,9421,Insomnia
+234,Male,53,Manual Labor,5.6,6.9,73,2,Underweight,110/80,68,5198,Sleep Apnea
+235,Male,54,Healthcare Worker,4.6,6.4,120,3,Overweight,124/89,74,8248,
+236,Female,22,Engineer,4.7,7.6,47,5,Normal,115/86,76,7024,Insomnia
+237,Female,47,Retired,4.4,9.3,67,9,Overweight,114/85,65,18429,Sleep Apnea
+238,Male,54,Office Worker,4.4,4.2,45,7,Underweight,131/83,69,9100,Sleep Apnea
+239,Female,66,Retired,4.9,7.5,118,5,Underweight,128/80,73,13866,Narcolepsy
+240,Female,59,Manual Labor,5.5,7.1,78,5,Underweight,138/86,88,7440,
+241,Female,48,Office Worker,7.8,6.9,79,9,Underweight,131/89,65,13140,
+242,Female,37,Office Worker,5.8,7.4,64,9,Underweight,123/90,94,10425,Sleep Apnea
+243,Male,40,Retired,9.5,9.3,85,4,Normal,119/71,71,17499,Insomnia
+244,Male,46,Office Worker,5.0,7.8,108,4,Overweight,131/72,76,9018,Insomnia
+245,Male,48,Retired,7.5,6.7,31,2,Normal,130/84,95,8094,Narcolepsy
+246,Male,37,Retired,8.1,6.3,76,9,Overweight,124/85,87,5771,
+247,Female,35,Engineer,5.6,4.8,43,3,Overweight,118/79,93,4129,Sleep Apnea
+248,Male,54,Teacher,8.3,9.6,78,7,Obese,135/87,73,18365,Insomnia
+249,Male,29,Healthcare Worker,9.4,5.1,19,6,Obese,132/81,88,9429,Insomnia
+250,Male,28,Healthcare Worker,6.5,5.5,83,4,Underweight,126/88,63,17398,Sleep Apnea
+251,Female,50,Teacher,4.8,5.1,41,8,Normal,114/75,94,8041,
+252,Female,27,Teacher,9.4,9.2,56,8,Overweight,113/82,79,2975,
+253,Female,22,Retired,7.7,5.6,72,5,Overweight,124/80,75,3006,Insomnia
+254,Male,33,Healthcare Worker,7.9,8.1,74,2,Underweight,139/80,88,13165,
+255,Female,69,Engineer,6.4,7.0,77,9,Obese,138/89,72,7838,
+256,Male,70,Engineer,5.9,5.1,54,7,Underweight,111/72,73,4056,Sleep Apnea
+257,Female,62,Engineer,5.7,6.2,26,10,Normal,111/71,62,12245,Insomnia
+258,Female,24,Office Worker,8.4,7.9,55,4,Underweight,122/72,86,19257,Sleep Apnea
+259,Male,70,Manual Labor,8.6,6.4,35,7,Obese,124/90,99,19049,Narcolepsy
+260,Female,32,Teacher,4.8,9.8,42,7,Normal,127/90,96,5533,Narcolepsy
+261,Male,60,Office Worker,8.9,6.4,85,6,Normal,130/85,88,8818,Narcolepsy
+262,Female,70,Engineer,5.8,9.6,117,10,Underweight,111/74,71,6239,Sleep Apnea
+263,Male,32,Engineer,6.9,9.8,90,9,Obese,117/75,68,3130,Sleep Apnea
+264,Female,61,Teacher,5.8,8.7,97,2,Obese,137/76,97,6100,Insomnia
+265,Female,67,Office Worker,7.5,7.5,71,1,Underweight,131/82,64,12368,
+266,Female,70,Healthcare Worker,5.3,9.3,27,2,Normal,112/74,71,15042,Narcolepsy
+267,Male,25,Healthcare Worker,7.2,8.9,119,7,Overweight,121/80,100,8662,Narcolepsy
+268,Male,54,Teacher,5.2,9.7,75,1,Obese,113/73,73,12403,Insomnia
+269,Male,35,Manual Labor,7.8,5.5,93,2,Underweight,136/86,55,17003,Insomnia
+270,Male,33,Retired,7.0,9.0,21,1,Underweight,128/88,99,17103,
+271,Male,23,Retired,9.1,6.8,102,7,Overweight,118/89,78,15241,Narcolepsy
+272,Female,45,Office Worker,8.7,8.3,25,10,Obese,116/87,68,14065,
+273,Female,23,Healthcare Worker,7.7,5.9,79,1,Obese,137/79,72,4977,
+274,Male,69,Office Worker,8.9,5.3,35,4,Underweight,114/74,77,17474,
+275,Female,68,Teacher,8.4,4.6,20,3,Obese,132/75,68,6434,Narcolepsy
+276,Male,47,Teacher,5.3,9.0,90,4,Normal,137/90,66,3754,
+277,Male,32,Manual Labor,8.4,4.2,20,2,Normal,139/71,64,18704,Narcolepsy
+278,Female,46,Engineer,5.2,4.3,31,9,Underweight,123/76,97,2992,Insomnia
+279,Male,56,Office Worker,6.7,9.8,29,3,Obese,140/88,64,7622,
+280,Male,67,Retired,9.4,8.0,43,9,Overweight,115/85,67,16960,Insomnia
+281,Female,40,Manual Labor,5.5,8.7,89,6,Obese,135/85,63,7584,Sleep Apnea
+282,Female,48,Engineer,6.9,5.0,50,1,Underweight,119/79,89,9997,Insomnia
+283,Male,28,Retired,8.2,4.6,38,6,Normal,124/78,87,14039,Insomnia
+284,Male,66,Engineer,4.4,4.9,104,7,Normal,134/87,56,19153,Insomnia
+285,Female,58,Teacher,7.4,7.2,59,4,Overweight,135/81,80,4602,
+286,Male,63,Engineer,9.0,5.0,90,7,Underweight,129/82,59,11943,Narcolepsy
+287,Male,58,Retired,4.2,4.3,16,7,Underweight,118/72,93,11856,
+288,Male,25,Office Worker,5.5,6.4,52,10,Obese,135/88,84,14136,
+289,Male,55,Manual Labor,5.1,7.7,115,1,Overweight,128/76,74,5682,
+290,Male,51,Manual Labor,9.1,9.7,38,2,Underweight,125/77,60,15118,
+291,Male,22,Healthcare Worker,6.7,7.5,19,10,Underweight,124/89,66,14448,
+292,Male,32,Office Worker,6.4,4.0,104,10,Overweight,127/89,81,13003,Narcolepsy
+293,Male,31,Office Worker,9.4,6.9,48,1,Overweight,126/77,70,13271,Insomnia
+294,Female,22,Office Worker,6.2,6.9,26,1,Normal,124/80,98,15136,Narcolepsy
+295,Male,45,Teacher,7.9,8.7,83,7,Overweight,124/82,97,18510,Insomnia
+296,Male,64,Teacher,6.9,5.6,33,7,Underweight,115/81,77,2651,Narcolepsy
+297,Male,60,Healthcare Worker,5.1,6.5,108,8,Obese,124/85,95,3617,
+298,Male,42,Healthcare Worker,5.4,8.9,95,10,Normal,118/73,81,6485,Sleep Apnea
+299,Male,28,Healthcare Worker,8.8,8.8,104,7,Normal,115/78,95,3316,
+300,Male,49,Retired,4.2,8.8,46,4,Underweight,136/77,66,13832,Insomnia
+301,Male,39,Office Worker,6.9,4.7,83,3,Underweight,131/89,99,7659,Narcolepsy
+302,Male,42,Retired,4.0,6.4,20,3,Obese,127/80,62,9984,Narcolepsy
+303,Male,59,Teacher,8.2,4.3,99,6,Normal,114/86,81,11360,
+304,Female,25,Teacher,8.9,5.4,65,7,Normal,126/78,94,18351,Insomnia
+305,Female,43,Engineer,5.0,5.6,40,7,Obese,127/74,56,16827,
+306,Male,59,Manual Labor,9.0,4.8,31,4,Overweight,117/82,96,16576,Narcolepsy
+307,Female,28,Manual Labor,5.3,9.4,78,6,Underweight,110/87,79,13968,Narcolepsy
+308,Male,43,Teacher,6.0,4.6,25,2,Underweight,110/80,76,6898,Narcolepsy
+309,Male,62,Retired,6.8,7.9,32,8,Obese,121/73,58,14267,Sleep Apnea
+310,Male,28,Engineer,6.5,8.5,45,2,Overweight,139/85,95,18559,
+311,Male,65,Retired,7.5,6.5,94,1,Obese,139/83,57,6076,Insomnia
+312,Male,52,Manual Labor,7.6,5.4,43,2,Obese,139/85,65,6549,
+313,Female,28,Retired,5.4,5.4,39,5,Normal,138/90,70,2800,Narcolepsy
+314,Male,46,Manual Labor,6.0,6.9,96,3,Obese,116/77,76,5338,Sleep Apnea
+315,Male,37,Engineer,9.1,7.2,77,3,Overweight,117/87,84,9397,Sleep Apnea
+316,Male,53,Office Worker,9.3,7.4,104,3,Obese,134/76,63,11419,Insomnia
+317,Female,24,Healthcare Worker,6.1,6.7,33,8,Underweight,120/80,68,15458,Narcolepsy
+318,Male,44,Healthcare Worker,8.6,9.1,63,1,Normal,118/81,57,3373,Narcolepsy
+319,Female,64,Office Worker,5.7,4.9,20,8,Normal,121/87,75,2620,
+320,Female,32,Office Worker,7.7,9.0,20,7,Obese,134/76,72,16148,Sleep Apnea
+321,Male,22,Teacher,5.1,4.8,48,8,Overweight,121/83,64,4266,
+322,Female,69,Teacher,7.4,4.3,40,8,Underweight,121/86,71,17713,Narcolepsy
+323,Male,46,Teacher,7.2,8.3,47,4,Normal,140/77,72,10938,Sleep Apnea
+324,Male,62,Healthcare Worker,9.2,7.4,37,10,Overweight,134/90,80,13987,Insomnia
+325,Female,27,Engineer,4.6,5.8,28,6,Normal,133/74,56,6293,Insomnia
+326,Female,44,Healthcare Worker,4.4,6.3,38,5,Underweight,118/84,74,11566,Narcolepsy
+327,Female,25,Engineer,4.0,4.4,104,3,Obese,119/77,100,14026,
+328,Female,40,Manual Labor,7.3,7.8,36,1,Underweight,113/89,92,12592,Sleep Apnea
+329,Male,34,Retired,8.7,8.3,66,6,Normal,123/76,73,10725,Sleep Apnea
+330,Male,37,Healthcare Worker,6.6,6.5,53,8,Normal,117/75,86,16628,
+331,Male,49,Office Worker,4.3,9.5,20,4,Overweight,121/83,100,9424,Sleep Apnea
+332,Male,53,Retired,4.2,9.5,100,1,Normal,114/83,74,11822,Narcolepsy
+333,Female,60,Office Worker,4.2,5.9,47,5,Obese,121/81,83,10386,
+334,Male,60,Engineer,6.0,6.5,66,1,Obese,111/73,98,8612,Narcolepsy
+335,Female,68,Healthcare Worker,8.0,8.5,29,9,Underweight,123/77,61,16245,Insomnia
+336,Male,31,Office Worker,4.2,8.5,48,6,Obese,117/82,65,11519,Narcolepsy
+337,Female,32,Healthcare Worker,7.5,6.9,91,1,Normal,138/71,71,6290,Sleep Apnea
+338,Female,36,Manual Labor,9.1,5.3,110,9,Overweight,111/86,93,8190,Insomnia
+339,Male,30,Teacher,4.7,6.2,101,9,Overweight,110/84,65,7986,Insomnia
+340,Male,52,Teacher,6.2,8.0,26,2,Obese,133/84,92,5016,Insomnia
+341,Male,38,Healthcare Worker,5.8,5.6,62,10,Normal,111/87,96,10807,Sleep Apnea
+342,Male,69,Teacher,4.6,6.1,117,3,Underweight,136/76,66,12200,Sleep Apnea
+343,Female,45,Engineer,7.0,8.7,70,5,Obese,135/77,85,18823,Insomnia
+344,Male,30,Engineer,4.6,6.2,24,8,Normal,123/82,88,18801,Sleep Apnea
+345,Male,31,Healthcare Worker,6.0,5.3,52,2,Underweight,119/71,67,12470,Sleep Apnea
+346,Male,45,Manual Labor,6.4,8.1,61,10,Underweight,110/89,80,13656,Sleep Apnea
+347,Female,66,Office Worker,7.7,8.9,90,7,Obese,122/77,68,12706,
+348,Female,46,Manual Labor,5.2,4.1,47,6,Overweight,126/71,64,14878,
+349,Female,60,Manual Labor,6.5,8.5,78,10,Underweight,139/78,91,19496,Sleep Apnea
+350,Female,46,Engineer,7.9,8.7,106,10,Underweight,132/75,76,14410,Narcolepsy
+351,Male,33,Office Worker,8.1,7.2,84,10,Underweight,112/84,58,2635,Insomnia
+352,Male,59,Healthcare Worker,6.1,9.7,103,1,Underweight,124/89,83,11393,Sleep Apnea
+353,Female,65,Engineer,4.6,8.1,115,4,Underweight,137/89,57,6430,Insomnia
+354,Female,46,Healthcare Worker,6.8,5.6,26,4,Obese,110/84,66,5245,Insomnia
+355,Male,26,Retired,4.6,7.2,67,5,Underweight,117/87,98,4966,Sleep Apnea
+356,Male,55,Healthcare Worker,5.5,5.2,69,2,Underweight,126/83,72,10480,Sleep Apnea
+357,Male,68,Engineer,4.2,7.2,98,3,Obese,130/88,94,9611,Narcolepsy
+358,Male,29,Manual Labor,4.1,9.1,37,1,Overweight,127/70,74,8737,Narcolepsy
+359,Female,52,Engineer,6.6,4.6,69,6,Overweight,111/77,99,10666,Sleep Apnea
+360,Male,42,Manual Labor,9.4,6.8,60,9,Underweight,113/90,88,19111,Sleep Apnea
+361,Male,62,Office Worker,7.6,4.5,39,4,Underweight,138/87,78,13693,Insomnia
+362,Male,26,Healthcare Worker,5.3,7.1,85,8,Underweight,114/78,93,16662,Sleep Apnea
+363,Female,24,Office Worker,5.9,9.9,49,7,Overweight,129/74,61,14101,
+364,Female,28,Teacher,4.6,5.6,113,4,Underweight,128/88,97,11323,Narcolepsy
+365,Female,37,Office Worker,6.1,8.1,20,7,Overweight,119/85,81,17605,Insomnia
+366,Female,58,Engineer,8.2,5.9,94,6,Obese,121/87,93,8428,
+367,Female,60,Manual Labor,6.9,5.8,62,9,Obese,137/90,57,9552,Narcolepsy
+368,Female,49,Teacher,6.3,5.7,69,6,Obese,118/77,98,6110,Narcolepsy
+369,Male,23,Retired,6.8,6.1,32,7,Obese,112/73,87,10046,Narcolepsy
+370,Male,30,Healthcare Worker,5.0,4.3,99,10,Overweight,114/89,56,14596,
+371,Female,34,Office Worker,6.6,9.0,68,3,Normal,115/79,100,18981,Insomnia
+372,Male,27,Office Worker,4.6,9.0,78,4,Overweight,130/70,100,14169,Insomnia
+373,Male,52,Healthcare Worker,7.3,8.3,96,6,Overweight,123/73,63,9781,
+374,Female,65,Manual Labor,5.2,9.2,62,9,Obese,121/79,100,6366,Insomnia
+375,Male,64,Engineer,5.4,8.9,19,3,Overweight,124/84,63,13862,Insomnia
+376,Female,62,Engineer,7.5,6.0,120,10,Overweight,134/90,70,18887,
+377,Female,69,Manual Labor,4.3,6.5,81,9,Underweight,136/70,88,2799,Narcolepsy
+378,Male,30,Engineer,7.8,5.1,26,1,Obese,116/77,59,9017,Insomnia
+379,Male,48,Healthcare Worker,6.7,4.7,21,7,Obese,118/83,92,10490,
+380,Male,22,Office Worker,5.6,7.2,48,6,Obese,139/80,66,17637,Insomnia
+381,Male,29,Teacher,4.4,7.3,29,3,Underweight,122/79,94,19277,Sleep Apnea
+382,Female,44,Retired,9.0,6.9,113,5,Obese,126/71,62,17940,
+383,Male,33,Office Worker,6.5,6.1,36,4,Overweight,123/71,75,14964,Narcolepsy
+384,Male,29,Retired,4.7,8.6,43,8,Underweight,116/78,63,14463,Insomnia
+385,Female,65,Manual Labor,7.6,6.5,45,7,Underweight,110/76,97,8528,
+386,Female,70,Manual Labor,8.9,6.4,54,5,Underweight,135/71,82,10775,Sleep Apnea
+387,Male,44,Retired,6.2,6.5,87,3,Normal,125/75,57,15766,Insomnia
+388,Female,34,Manual Labor,7.8,8.0,69,4,Normal,124/70,93,11997,Sleep Apnea
+389,Female,44,Engineer,4.1,7.2,39,10,Underweight,127/70,95,14620,Insomnia
+390,Male,50,Office Worker,7.7,8.7,46,1,Underweight,119/84,75,4175,Insomnia
+391,Male,53,Retired,5.5,6.0,88,8,Overweight,131/73,86,11988,Insomnia
+392,Female,40,Office Worker,8.3,5.8,53,5,Normal,127/77,79,11890,
+393,Female,25,Teacher,7.1,9.5,17,1,Obese,137/85,90,4902,Narcolepsy
+394,Male,38,Office Worker,5.4,5.6,114,7,Normal,139/85,61,7037,Insomnia
+395,Female,52,Retired,4.2,8.8,107,9,Normal,130/83,100,9394,Insomnia
+396,Male,64,Engineer,6.4,5.8,83,5,Overweight,110/70,99,5394,Sleep Apnea
+397,Female,62,Manual Labor,7.4,7.3,62,2,Obese,122/88,64,3153,
+398,Male,56,Manual Labor,4.8,4.4,74,4,Obese,116/81,87,19244,
+399,Male,29,Healthcare Worker,4.7,6.1,15,2,Normal,124/87,95,8531,Sleep Apnea
+400,Female,67,Office Worker,9.4,6.7,74,7,Obese,128/74,56,16057,Narcolepsy
+401,Male,37,Manual Labor,5.1,4.6,110,3,Overweight,124/87,63,11081,Sleep Apnea
+402,Female,55,Retired,6.9,4.7,67,10,Normal,137/85,93,7351,Sleep Apnea
+403,Male,70,Healthcare Worker,6.9,9.9,42,2,Normal,113/80,83,4722,Insomnia
+404,Male,44,Teacher,6.4,8.2,54,4,Underweight,136/71,62,5345,Narcolepsy
+405,Female,56,Retired,6.0,7.1,116,4,Obese,131/75,78,19090,
+406,Male,30,Teacher,6.5,7.2,73,4,Overweight,118/79,74,9677,
+407,Male,23,Office Worker,9.4,6.7,98,6,Normal,131/71,82,12103,
+408,Male,34,Retired,7.4,4.3,20,10,Underweight,134/78,90,19370,Sleep Apnea
+409,Male,62,Manual Labor,5.9,4.6,42,1,Normal,114/78,74,4077,Narcolepsy
+410,Female,47,Office Worker,4.7,5.7,110,1,Normal,110/75,88,6283,Narcolepsy
+411,Female,50,Retired,4.2,9.4,48,4,Underweight,125/90,56,7414,Narcolepsy
+412,Male,46,Engineer,7.3,4.5,99,4,Obese,128/89,59,16636,Narcolepsy
+413,Female,67,Manual Labor,6.9,4.9,101,7,Obese,139/89,75,6366,Insomnia
+414,Male,38,Office Worker,8.8,4.5,59,6,Obese,116/85,74,5266,Narcolepsy
+415,Male,44,Healthcare Worker,4.0,8.4,94,4,Underweight,131/78,100,10921,
+416,Female,48,Engineer,6.3,6.4,59,3,Normal,137/87,87,4224,Sleep Apnea
+417,Male,48,Teacher,7.6,8.0,114,10,Obese,128/73,99,9075,Insomnia
+418,Male,47,Healthcare Worker,8.2,4.1,78,6,Obese,117/89,94,12692,
+419,Female,49,Office Worker,8.5,4.3,99,3,Obese,131/85,97,2585,Sleep Apnea
+420,Male,32,Manual Labor,4.7,8.3,77,10,Overweight,134/76,93,5054,Narcolepsy
+421,Male,46,Healthcare Worker,9.3,5.3,107,1,Overweight,112/76,71,8727,Insomnia
+422,Male,60,Manual Labor,8.4,7.2,60,4,Obese,137/78,83,6375,Narcolepsy
+423,Female,29,Manual Labor,5.5,8.5,101,8,Underweight,111/72,83,14385,Narcolepsy
+424,Female,40,Healthcare Worker,9.0,5.2,53,6,Underweight,123/79,93,18386,Sleep Apnea
+425,Male,37,Retired,9.0,8.8,15,6,Obese,111/81,55,5518,Narcolepsy
+426,Male,53,Healthcare Worker,4.9,4.1,25,7,Underweight,111/82,82,5222,
+427,Female,59,Manual Labor,9.3,7.6,49,9,Underweight,132/79,87,9746,Sleep Apnea
+428,Female,52,Office Worker,4.9,5.0,60,9,Normal,124/79,74,7575,
+429,Female,61,Office Worker,9.0,10.0,27,5,Underweight,123/73,96,6281,Insomnia
+430,Male,67,Manual Labor,5.3,6.9,59,5,Normal,119/72,87,8640,Insomnia
+431,Male,45,Healthcare Worker,9.4,9.1,77,7,Obese,121/74,78,15412,Narcolepsy
+432,Female,58,Manual Labor,8.7,5.3,54,5,Normal,129/89,80,12776,
+433,Male,48,Teacher,6.5,5.8,70,7,Overweight,122/78,69,11420,Insomnia
+434,Male,66,Engineer,6.0,6.7,100,1,Underweight,120/72,75,12231,Narcolepsy
+435,Female,68,Healthcare Worker,7.0,7.3,18,4,Obese,136/79,92,3774,Insomnia
+436,Male,46,Healthcare Worker,6.0,8.8,37,8,Obese,121/73,90,6214,Narcolepsy
+437,Female,63,Manual Labor,9.3,8.4,70,3,Obese,114/81,85,11024,Narcolepsy
+438,Female,57,Retired,6.4,9.2,26,4,Overweight,117/89,93,18462,
+439,Male,56,Manual Labor,5.0,4.3,48,7,Underweight,139/77,69,16094,
+440,Female,38,Retired,5.1,7.0,40,8,Overweight,121/80,74,7821,Narcolepsy
+441,Female,70,Healthcare Worker,5.8,6.8,30,6,Obese,117/74,79,14962,Narcolepsy
+442,Female,38,Retired,8.1,6.2,114,2,Normal,129/70,85,3220,
+443,Female,33,Manual Labor,8.7,4.3,91,4,Overweight,116/71,73,4645,Narcolepsy
+444,Male,70,Retired,8.6,4.6,55,5,Underweight,113/82,87,17270,Narcolepsy
+445,Male,58,Office Worker,4.9,8.2,103,1,Normal,115/81,99,6611,Sleep Apnea
+446,Male,53,Office Worker,8.1,7.6,49,5,Underweight,134/72,70,7083,
+447,Male,31,Teacher,7.8,9.6,88,5,Normal,137/72,63,17668,Narcolepsy
+448,Female,29,Teacher,9.4,6.4,38,9,Obese,127/77,96,6044,Sleep Apnea
+449,Female,24,Manual Labor,7.8,9.5,118,6,Overweight,110/77,74,5897,Sleep Apnea
+450,Female,63,Engineer,5.8,5.1,26,5,Obese,123/77,80,5149,Sleep Apnea
+451,Female,26,Engineer,4.8,9.7,54,4,Normal,132/72,73,4459,Sleep Apnea
+452,Male,28,Retired,8.2,6.0,50,9,Underweight,128/88,95,9701,Insomnia
+453,Male,46,Office Worker,8.2,9.9,108,10,Obese,134/73,82,7997,
+454,Female,57,Retired,6.9,9.0,48,6,Overweight,131/75,81,11482,
+455,Male,66,Healthcare Worker,7.4,5.7,50,1,Overweight,131/82,63,17260,Narcolepsy
+456,Female,28,Office Worker,8.5,5.3,28,7,Underweight,127/90,62,7166,Narcolepsy
+457,Male,41,Teacher,6.0,4.8,61,6,Obese,139/90,93,9809,Insomnia
+458,Female,60,Manual Labor,4.4,8.8,46,7,Underweight,118/89,58,15526,Sleep Apnea
+459,Male,70,Engineer,4.1,5.7,92,4,Normal,130/76,83,3495,Insomnia
+460,Male,44,Teacher,6.5,6.4,57,10,Normal,114/72,66,9820,Narcolepsy
+461,Female,49,Teacher,8.8,7.8,77,3,Normal,137/73,93,7237,Narcolepsy
+462,Female,23,Healthcare Worker,7.7,7.1,31,5,Overweight,129/78,77,19729,Sleep Apnea
+463,Male,25,Healthcare Worker,4.7,4.7,57,2,Normal,134/80,84,12703,Insomnia
+464,Female,45,Engineer,8.1,4.8,62,6,Overweight,113/89,73,16426,Insomnia
+465,Male,23,Healthcare Worker,5.3,5.5,20,10,Normal,123/87,83,16277,Sleep Apnea
+466,Male,36,Engineer,6.6,6.2,46,9,Obese,116/70,64,17356,
+467,Male,32,Engineer,4.1,6.9,17,5,Obese,127/87,60,6538,Insomnia
+468,Female,52,Healthcare Worker,6.2,9.6,67,2,Normal,110/88,94,11576,Insomnia
+469,Female,67,Healthcare Worker,8.6,5.6,24,5,Underweight,131/84,74,10959,Insomnia
+470,Female,62,Manual Labor,9.3,4.0,118,10,Overweight,128/86,69,12973,Insomnia
+471,Male,26,Engineer,8.5,4.2,18,10,Normal,114/87,67,5569,Sleep Apnea
+472,Male,55,Teacher,9.3,7.5,61,4,Underweight,129/75,63,8295,Insomnia
+473,Female,57,Engineer,4.4,5.1,58,1,Obese,114/70,73,16874,Sleep Apnea
+474,Female,66,Manual Labor,6.6,7.7,26,6,Overweight,127/73,63,18203,Narcolepsy
+475,Male,34,Engineer,6.5,8.6,80,6,Normal,122/72,85,14928,Sleep Apnea
+476,Male,52,Healthcare Worker,4.2,9.5,118,5,Normal,116/82,69,5258,
+477,Female,50,Retired,8.8,6.9,35,3,Obese,111/84,69,12631,Insomnia
+478,Female,28,Retired,7.0,4.2,50,7,Normal,131/88,61,9703,
+479,Female,24,Healthcare Worker,6.8,5.2,47,1,Underweight,140/81,92,16310,
+480,Male,45,Teacher,6.5,4.5,72,1,Underweight,135/86,62,9150,Narcolepsy
+481,Female,49,Engineer,7.6,8.4,90,8,Normal,136/80,99,12710,Sleep Apnea
+482,Male,37,Retired,6.3,4.3,26,1,Normal,110/89,73,5677,
+483,Female,49,Retired,4.8,9.4,109,9,Obese,127/77,76,7756,Sleep Apnea
+484,Female,61,Office Worker,8.2,5.0,65,5,Normal,132/84,72,19947,Narcolepsy
+485,Female,24,Healthcare Worker,9.5,7.3,63,2,Overweight,125/77,68,11775,
+486,Female,45,Teacher,9.3,6.0,24,2,Obese,136/84,93,5719,Narcolepsy
+487,Male,32,Teacher,5.6,7.6,87,1,Obese,131/71,75,5934,Insomnia
+488,Male,39,Retired,6.9,4.2,115,3,Overweight,132/76,84,4931,Narcolepsy
+489,Male,62,Office Worker,8.5,7.0,117,1,Obese,130/88,69,18640,Sleep Apnea
+490,Female,53,Retired,5.3,9.2,47,7,Overweight,117/84,98,8722,Narcolepsy
+491,Female,64,Manual Labor,7.6,6.2,27,10,Normal,114/74,81,5009,Sleep Apnea
+492,Male,41,Manual Labor,8.7,9.3,90,10,Overweight,131/83,66,15216,Insomnia
+493,Female,54,Teacher,4.5,8.0,52,7,Underweight,136/85,66,5363,Sleep Apnea
+494,Female,62,Retired,7.0,4.1,97,9,Obese,130/82,88,8126,Sleep Apnea
+495,Male,68,Engineer,5.7,10.0,24,3,Underweight,134/73,65,18940,Sleep Apnea
+496,Female,55,Retired,8.1,6.5,29,10,Overweight,111/85,94,3603,Sleep Apnea
+497,Female,34,Retired,5.7,7.2,31,3,Overweight,122/82,100,19487,Sleep Apnea
+498,Male,57,Retired,7.2,9.4,59,10,Normal,125/79,77,12631,Insomnia
+499,Female,28,Engineer,9.2,5.6,33,3,Obese,135/78,100,4630,Insomnia
+500,Male,70,Manual Labor,8.1,9.2,35,2,Obese,131/88,69,12926,Narcolepsy
