@@ -175,6 +175,9 @@ print('\n正在导入商品订单数据...')
 # 读取Excel文件
 df_dingdan = pd.read_excel(DingDanShuJu)
 
+df_dingdan['商家编码'] = df_dingdan['商家编码'].fillna('没填编码')
+df_dingdan['应发货时间'] = df_dingdan['应发货时间'].str.replace('前', '')
+df_dingdan['退款金额'] = df_dingdan['退款金额'].replace('无退款申请', 0).astype(float)
 df_dingdan['子订单编号'] = df_dingdan['子订单编号'].astype(str)
 
 # ====================== 核心：去重处理（避免重复导入） ======================
@@ -184,7 +187,7 @@ try:
 except:
     existed_data4 = pd.DataFrame(columns=['子订单编号'])
 
-existed_data4['子订单编号'] = existed_data2['子订单编号'].astype(str)
+existed_data4['子订单编号'] = existed_data4['子订单编号'].astype(str)
 
 
 # 过滤重复数据
